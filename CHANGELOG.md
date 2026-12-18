@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Require Python 3.11.5 or newer and soupsieve 4: soupsieve 2.10 has three known vulnerabilities (CVE-2026-126190, CVE-2026-126191, CVE-2026-126193) and every fixed release needs Python 3.11.5, while Python 3.10 reached end of life in October 2026. CI tests Python 3.11, 3.12 and 3.14.
 - Organize the application into a `site_audit` package with focused transport/network, models, defaults, catalog, discovery, reporting, validation, and CLI modules.
 - Keep `python site_audit.py`, the Windows launcher, and legacy installed console entry points compatible; add `python -m site_audit`.
 - Move distribution versions to a dependency-free metadata module and update package discovery, manifests, coverage gates, and architecture documentation.
