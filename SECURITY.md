@@ -1,6 +1,6 @@
 # Security
 
-This utility sends GET/OPTIONS requests and optional TCP connections. Use only with authorization. Exposure checks do not guarantee website security.
+This utility sends GET/OPTIONS requests and optional TCP connections. Use only with authorization; see the [disclaimer](docs/DISCLAIMER.md). Exposure checks do not guarantee website security.
 
 Report vulnerabilities in the utility through the repository's private vulnerability reporting facility when available. Avoid publishing real tokens, cookies, infrastructure details, or sensitive reports in public issues. Use redacted local reproduction fixtures.
 

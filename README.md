@@ -2,6 +2,8 @@
 
 Scoped HTTP exposure checks and public URL discovery for websites you own or are authorized to test.
 
+> **Only scan with permission.** Scanning systems without authorization can be a criminal offence. Read the [disclaimer](docs/DISCLAIMER.md) before use.
+
 Current release candidate: **v1.1.0-rc.1** (Python package version `1.1.0rc1`). Published v1.0.0 remains experimental. This utility checks common exposed files, HTTP policies, cookies, CORS observations, and public inventories. It does not establish that a website is secure or replace a browser-based DAST scanner or penetration test.
 
 ## Install
@@ -147,6 +149,7 @@ Tests use local HTTP fixtures and mocks, never public websites. CI runs Windows/
 - [Project architecture](docs/ARCHITECTURE.md)
 - [Quality roadmap](docs/ROADMAP.md)
 - [Validation results](docs/VALIDATION.md)
+- [Disclaimer](docs/DISCLAIMER.md)
 - [Contributing](CONTRIBUTING.md)
 - [Changelog](CHANGELOG.md)
 
