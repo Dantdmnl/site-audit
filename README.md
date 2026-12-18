@@ -6,7 +6,7 @@ Current release candidate: **v1.1.0-rc.1** (Python package version `1.1.0rc1`). 
 
 ## Install
 
-Python 3.10 or newer is required. CI tests Windows/Linux with Python 3.10, 3.12, and 3.14. macOS is not currently CI-verified.
+Python 3.11.5 or newer is required. CI tests Windows/Linux with Python 3.11, 3.12, and 3.14. macOS is not currently CI-verified.
 
 Download the wheel or source from [GitHub Releases](https://github.com/Dantdmnl/site-audit/releases). Verify the download against the release's `SHA256SUMS` file. This project is not published to PyPI; do not assume a similarly named PyPI package is this utility.
 
@@ -141,7 +141,7 @@ python scripts/smoke_package.py
 python -m pip_audit --local --skip-editable
 ```
 
-Tests use local HTTP fixtures and mocks, never public websites. CI runs Windows/Linux on Python 3.10/3.12/3.14 with lint, tests, per-module coverage gates, package builds, clean wheel installations, and dependency auditing.
+Tests use local HTTP fixtures and mocks, never public websites. CI runs Windows/Linux on Python 3.11/3.12/3.14 with lint, tests, per-module coverage gates, package builds, clean wheel installations, and dependency auditing.
 
 - [Research and design](docs/RESEARCH.md)
 - [Project architecture](docs/ARCHITECTURE.md)

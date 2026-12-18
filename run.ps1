@@ -15,7 +15,7 @@ $dependencyStamp = "$venv\.site-audit-dependencies.json"
 $pythonCommand = if (Test-Path $venvPython) { $venvPython } else { "python" }
 
 # 1. Check Python availability
-Write-Status "Verifying Python 3.10+..." INFO
+Write-Status "Verifying Python 3.11.5+..." INFO
 try {
     $pyVersion = & $pythonCommand --version 2>&1
     if ($LASTEXITCODE -ne 0) {
@@ -23,16 +23,15 @@ try {
     }
     Write-Status "Found: $pyVersion" INFO
     
-    # validate Python 3.10+
-    if ($pyVersion -match '(\d+\.\d+)') {
-        $major, $minor = $matches[1].Split('.')
-        if ([int]$major -lt 3 -or ([int]$major -eq 3 -and [int]$minor -lt 10)) {
-            throw "Python 3.10+ required (found $($matches[1]))"
+    # validate Python 3.11.5+
+    if ($pyVersion -match '(\d+\.\d+(\.\d+)?)') {
+        if ([version]$matches[1] -lt [version]'3.11.5') {
+            throw "Python 3.11.5+ required (found $($matches[1]))"
         }
     }
 } catch {
     Write-Status "ERROR: $_" ERROR
-    Write-Status "Install Python 3.10+ from https://python.org" WARN
+    Write-Status "Install Python 3.11.5+ from https://python.org" WARN
     exit 1
 }
 

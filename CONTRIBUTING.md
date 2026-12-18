@@ -8,6 +8,6 @@ Use local fixtures in automated tests. Each high/critical detection needs positi
 
 All HTTP checks use `site_audit.core` through the shared `site_audit.network` helpers. Redirects, retries, auth, and discovery obey shared scope/limits. Keep shared models in `models.py`; discovery and reporting must not import CLI orchestration. Patch the owning module in tests, not a former flat-script global. The package tests check the import graph for cycles. See docs/ARCHITECTURE.md before introducing another module.
 
-Document schema/exit changes and add regression tests for reported bugs. CI covers Windows/Linux and Python 3.10/3.12/3.14; local success does not replace that matrix. Package smoke checks run console, module, and legacy console entry points outside the checkout.
+Document schema/exit changes and add regression tests for reported bugs. CI covers Windows/Linux and Python 3.11/3.12/3.14; local success does not replace that matrix. Package smoke checks run console, module, and legacy console entry points outside the checkout.
 
 Record user-facing changes in CHANGELOG.md. Release candidates remain GitHub prereleases. Before tagging, pass the remote matrix on the exact release commit. Use an annotated tag, build immutable source/wheel artifacts, publish SHA-256 checksums and validation notes, and verify uploaded assets. Never overwrite an existing release/tag. Stable releases must satisfy docs/RESEARCH.md and accurately describe remaining limits.
